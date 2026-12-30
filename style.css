@@ -24,6 +24,422 @@ body {
   align-items: center;
 }
 
+hr {
+  width: 80%;
+  border-radius: 0px;
+  border: none;
+  border-bottom: solid 2px #000000;
+  margin: 24px;
+  color: #00000000;
+}
+
+/* HEADER */
+
+.header {
+  width: 100%;
+  height: 72px;
+  padding: 0 auto;
+  background-color: var(--primary-COLOR-variant);
+  border: 0px;
+  display: flex;
+  align-items: center;
+  font-family: "Noto Serif";
+  position: sticky;
+}
+
+.navigation {
+  width: 100%;
+  max-width: 1600px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.Nav-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  height: 64px;
+  width: auto;
+}
+
+.Menu {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.Menu a {
+  text-decoration: none;
+  color: #242424;
+  font-size: 16px;
+  font-weight: 350;
+  transition: color 0.2s ease;
+}
+
+.Menu a:hover {
+  color: #301209;
+  text-decoration: underline #301209;
+}
+
+.Nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.points-display {
+  background-color: #7070cf67;
+  padding: 4px 24px;
+}
+
+.Nav-right img {
+  height: 30px;
+}
+
+/* HERO */
+
+.hero {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  /* background-color: #12bdae; */
+  height: 700px;
+  max-width: 1600px;
+  width: 80%;
+  gap: 8px;
+  margin: 48px 0px;
+}
+
+.Hleft {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  /* background-color: #eb5a5a; */
+  height: 100%;
+  width: 50%;
+  padding: 18px;
+}
+
+.HeroText {
+  width: 100%;
+  text-align: start;
+}
+
+.HeroText h1 {
+  font-family: "Noto serif display";
+  font-size: 96px;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: -0.03em;
+}
+
+.Bottom {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-between;
+}
+
+.buttons {
+  display: flex;
+  height: 100%;
+  width: auto;
+  border: none;
+  padding: 12px 24px;
+  align-items: end;
+  gap: 12px;
+}
+
+.buttons img {
+  width: 100%;
+  aspect-ratio: 1;
+  filter: brightness(0) saturate(100%) invert(8%) sepia(17%) saturate(3083%)
+    hue-rotate(336deg) brightness(104%) contrast(99%);
+}
+
+.buttons button {
+  padding: 8px;
+  border: solid 4px #301209;
+  border-radius: 0;
+  background-color: #00000000;
+  width: 54px;
+  aspect-ratio: 1;
+}
+
+.HeroP {
+  width: 50%;
+  text-align: left;
+}
+
+.HeroP h4 {
+  font-family: "noto serif";
+  font-size: 24px;
+  font-weight: 350;
+  font-style: normal;
+  line-height: 1;
+}
+
+.Hright {
+  display: flex;
+  flex-direction: column;
+  background-image: url("images/IB\ \(1\).jpg");
+  background-size: cover;
+  align-items: center;
+  background-color: #d6d848;
+  height: 100%;
+  width: 50%;
+  overflow: hidden;
+}
+
+/* BRAND CAROUSEL */
+
+.brand-strip {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-around;
+  align-items: center;
+  height: 96px;
+  border-top: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+  padding: 4px;
+}
+
+.brand-strip div {
+  background-image: url("images/LOGOJK.png");
+  background-size: 100% 100%;
+  font-size: 16px;
+  border: solid 0px;
+  height: 100%;
+  aspect-ratio: 1;
+}
+
+.brand-strip p {
+  text-align: center;
+  height: 100%;
+  align-content: center;
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1600px;
+  height: 700px;
+  border: solid 0px;
+  margin: 24px auto 0px;
+  padding: 24px 0;
+}
+
+.Introduction {
+  text-align: center;
+  margin-bottom: 3px;
+  line-height: 0.9;
+}
+
+.Introduction h2 {
+  font-family: "Noto serif display";
+  font-size: 64px;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: -0.03em;
+}
+
+.Irena h2 {
+  font-family: "Noto serif display";
+  font-size: 64px;
+  font-weight: 400;
+  font-style: normal;
+  letter-spacing: 0.4em;
+}
+
+.boxes {
+  display: grid;
+  grid-template-areas: "about newsletter register";
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-content: center;
+  padding: 48px 20% 0px;
+  height: 100%;
+  gap: 24px;
+}
+
+.boxes div {
+  border: solid 2px;
+  text-align: center;
+  align-content: center;
+  height: 100%;
+}
+
+.boxes div.about {
+  grid-area: about;
+  background-color: #f1cb4b;
+}
+
+.boxes div.newsletter {
+  grid-area: newsletter;
+  background-color: #86d62b;
+}
+
+.boxes div.register {
+  grid-area: register;
+  background-color: #3de094;
+}
+
+/* PRODUCTS SECTION */
+
+.Popular-products {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1600px;
+  height: 700px;
+  border: solid 0px;
+  padding: 24px 0;
+  align-items: center;
+  text-align: center;
+}
+
+.Popular-heading h2 {
+  font-family: "Noto serif display";
+  font-size: 64px;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: -0.03em;
+}
+
+.Popular-heading p {
+  font-size: 18px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.product-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  width: 220px;
+  height: 340px;
+  border: solid 2px;
+  text-align: center;
+  align-items: center;
+  padding: 12px;
+}
+
+.product-image {
+  width: 100%;
+  aspect-ratio: 1;
+  background-color: #ffffff;
+}
+
+.product-card h4 {
+  font-size: 24px;
+  font-weight: 800;
+  margin-top: 4px;
+}
+
+.product-card p {
+  font-size: 16px;
+  text-wrap: wrap;
+  margin: 8px 0px;
+}
+
+/* SOCIAL MEDIA SECTION */
+
+.socials {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1600px;
+  height: 700px;
+  border: solid 0px;
+  padding: 24px 0;
+  align-items: center;
+  gap: 48px;
+}
+
+.socials h2 {
+  font-family: "Noto serif display";
+  font-size: 64px;
+  font-weight: 300;
+  font-style: normal;
+  letter-spacing: -0.03em;
+}
+
+.social-list {
+  display: inline-flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.social-block {
+  width: 220px;
+  aspect-ratio: 1;
+  background-color: #50c1c4;
+  background-image: url("images/LOGOJK.png");
+  background-size: 100% 100%;
+}
+
+/* FOOTER */
+
+.footer {
+  display: flex;
+  width: 100%;
+  min-height: 100px;
+  background-color: #303030;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer p {
+  font-size: 16px;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary-COLOR: #fff2e5;
+  --primary-COLOR-variant: #fff8ef;
+}
+
+body {
+  background-color: var(--primary-COLOR);
+  color: #242424;
+  font-family: "Noto Sans", "Noto Serif", "Noto Serif Display";
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  align-items: center;
+}
+
 
 /* HEADER */
 
