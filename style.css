@@ -66,16 +66,29 @@ hr {
 
 .logo {
   display: flex;
+  align-items: center;
   justify-content: center;
   height: 64px;
   width: auto;
+  gap: 4px;
+}
+
+.logo img {
+  height:100%;
+}
+
+.logo h5{
+  font-family: "noto serif display";
+  font-size: 20px;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .Menu {
   display: flex;
   align-items: center;
-  gap: 12px;
-  white-space: nowrap;
+  gap: 18px;
+  margin: 8px 0px 0px 24px;
 }
 
 .Menu a {
